@@ -47,6 +47,8 @@ async function run() {
         const quizCollection = client.db('bright-space-db').collection('quiz-collection')
         const questionCollection = client.db('bright-space-db').collection('questions-collection')
         const blogCollection = client.db('bright-space-db').collection('blogs-collection')
+        const enrollmentsCollection = client.db('bright-space-db').collection('enrollment-collection')
+
 
     // users related apis
     // get all users
